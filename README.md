@@ -1,6 +1,6 @@
 # Questões de agrimensura
 
-App com 285 questões de concurso de agrimensura e topografia, com gabarito comentado, revisão das erradas e simulado. Funciona sem internet depois de instalado.
+App com 285 questões de concurso de agrimensura e topografia, com explicação passo a passo, desenhos, revisão das erradas e simulado. Funciona sem internet depois de instalado.
 
 **Abrir:** https://anisiommm-source.github.io/questoes-agrimensura/
 
@@ -14,7 +14,8 @@ O progresso fica guardado só no aparelho. No fim da tela inicial há botões pa
 ## Arquivos
 
 - `index.html`: o app inteiro.
-- `questoes.json`: uma questão por linha. `n` é o número, `p` a prova, `a` o assunto, `q` o enunciado, `o` as alternativas, `r` a posição da resposta certa (a primeira é 0) e `e` a explicação. Sem `o`, a questão é de certo (0) ou errado (1).
+- `questoes.json`: uma questão por linha. `n` é o número, `p` a prova, `a` o assunto, `q` o enunciado, `o` as alternativas, `r` a posição da resposta certa (a primeira é 0), `e` o resumo e `x` a explicação completa. Sem `o`, a questão é de certo (0) ou errado (1).
+  - Em `x`, cada linha começa com uma marca: `= ` título do passo, `» ` conta, `! ` resultado, `• ` item, `| ` linha de tabela, `@` desenho, `a) ` motivo de a letra a estar errada, `K ` frase corrigida e `D ` o que guardar.
 - `sw.js`: guarda os arquivos no aparelho. A cada mudança em qualquer arquivo, aumente o número em `VERSAO`, senão quem já instalou continua na versão antiga.
 
 ## Origem
