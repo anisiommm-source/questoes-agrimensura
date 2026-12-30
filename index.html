@@ -325,11 +325,11 @@ function bloco(ls){let h='',u=[],t=[];
   f();return h}
 function explica(q,r){const P=[],W=[],D=[],o=q.o||['Certo','Errado'];let K='',b=D;
   for(const l of q.x.split('\n')){if(l.startsWith('= ')){b=[];P.push([l.slice(2),b])}else if(/^[a-e]\) /.test(l))W.push([LET.indexOf(l[0]),l.slice(3)]);else if(l.startsWith('K '))K=l.slice(2);else if(l.startsWith('D ')){b=D;D.push(l.slice(2))}else b.push(l)}
-  const meu=q.o&&W.find(w=>w[0]===r),outras=W.filter(w=>w!==meu),nome=j=>o[j].length<=26?o[j]:'a letra '+LET[j];
+  const meu=q.o&&W.find(w=>w[0]===r),outras=W.filter(w=>w!==meu),nome=j=>o[j].length<=26?`“${o[j]}”`:'a letra '+LET[j];
   return P.map(([t,ls],i)=>`<section class="ps"><h4>${P.length>1?`<i>${i+1}</i>`:''}<span>${fmt(t)}</span></h4>${bloco(ls)}</section>`).join('')
     +(K?`<section class="cx ok"><h4>A frase certa seria</h4><p>${fmt(K)}</p></section>`:'')
     +(meu?`<section class="cx no"><h4>Por que não é ${esc(nome(r))}</h4><p>${fmt(meu[1])}</p></section>`:'')
-    +(outras.length?`<section class="ps"><h4>${meu?'As outras alternativas':'Por que as outras estão erradas'}</h4><ul class="out">${outras.map(w=>`<li><b>${LET[w[0]]}</b><span>${fmt(w[1])}</span></li>`).join('')}</ul></section>`:'')
+    +(outras.length?`<section class="ps"><h4>${meu?'As outras alternativas':'Por que não são as outras'}</h4><ul class="out">${outras.map(w=>`<li><b>${LET[w[0]]}</b><span>${fmt(w[1])}</span></li>`).join('')}</ul></section>`:'')
     +(D.length?`<section class="cx di"><h4>Para guardar</h4>${bloco(D)}</section>`:'')}
 const passos=q=>(q.x.match(/^= /gm)||[]).length;
 addEventListener('click',e=>{const b=e.target.closest('.ver'),q=b&&BY[b.dataset.n];if(!q)return;if(dl.open)dl.close();
@@ -380,7 +380,7 @@ $('#zera').onclick=()=>{janela('Zerar o progresso?','Apaga as respostas, as marc
 $('#ops').addEventListener('click',e=>{const b=e.target.closest('.op');if(b&&b.getAttribute('aria-disabled')!=='true')responde(+b.dataset.j)});
 $('#prox').onclick=avanca;$('#ant').onclick=()=>{if(sess.i){sess.i--;gr('qagr:rodada',sess);desenha()}};$('#sai').onclick=()=>mostra('inicio');
 $('#marca').onclick=()=>{const n=sess.ids[sess.i],v=marc(BY[n])?0:1;S.m[n]=[v,Date.now()];guarda();$('#marca').setAttribute('aria-pressed',!!v)};
-addEventListener('keydown',e=>{if(view!=='quiz'||dl.open||e.ctrlKey||e.metaKey||e.altKey)return;const q=BY[sess.ids[sess.i]],k=e.key.toLowerCase();let j=q.o?LET.indexOf(k):{c:0,e:1}[k];if(j==null||j<0)j=/^[1-5]$/.test(k)?+k-1:-1;const n=(q.o||[1,1]).length;if(j>=0&&j<n){e.preventDefault();responde(j)}else if(k==='arrowright'||(k==='enter'&&!e.target.closest('button'))){e.preventDefault();avanca()}else if(k==='arrowleft'){e.preventDefault();$('#ant').click()}});
+addEventListener('keydown',e=>{if(view!=='quiz'||dl.open||e.ctrlKey||e.metaKey||e.altKey||e.target.closest?.('summary'))return;const q=BY[sess.ids[sess.i]],k=e.key.toLowerCase();let j=q.o?LET.indexOf(k):{c:0,e:1}[k];if(j==null||j<0)j=/^[1-5]$/.test(k)?+k-1:-1;const n=(q.o||[1,1]).length;if(j>=0&&j<n){e.preventDefault();responde(j)}else if(k==='arrowright'||(k==='enter'&&!e.target.closest('button'))){e.preventDefault();avanca()}else if(k==='arrowleft'){e.preventDefault();$('#ant').click()}});
 addEventListener('popstate',()=>{const h=history.state?.v,v=h==='quiz'&&sess?'quiz':h==='fim'&&ult?'fim':'inicio';if(dl.open)dl.close();if(v===view)return;mostra(v,false);if(v==='quiz')desenha()});
 addEventListener('visibilitychange',()=>{if(document.hidden&&sess)gr('qagr:rodada',sess)});
 
