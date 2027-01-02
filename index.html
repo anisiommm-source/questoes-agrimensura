@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Questões de agrimensura</title>
-<meta name="description" content="305 questões de concurso de agrimensura e topografia, com explicação passo a passo, revisão das erradas e simulado.">
+<meta name="description" content="380 questões de concurso de agrimensura e topografia, com explicação passo a passo, revisão das erradas e simulado.">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffc61a">
@@ -11,7 +11,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-180.png">
 <meta property="og:title" content="Questões de agrimensura">
-<meta property="og:description" content="305 questões de concurso, com explicação passo a passo e simulado.">
+<meta property="og:description" content="380 questões de concurso, com explicação passo a passo e simulado.">
 <meta property="og:image" content="https://anisiommm-source.github.io/questoes-agrimensura/icon-512.png">
 <link rel="preload" href="fontes/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fontes/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -56,7 +56,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:
 <header id="topo" class="faixa"><div class="miolo">
   <h1>Questões de agrimensura</h1>
   <div class="leit">
-    <p><b id="n-resp">0</b><span>de 305 respondidas</span></p>
+    <p><b id="n-resp">0</b><span>de 380 respondidas</span></p>
     <p><b id="n-ace">–</b><span>de acerto</span></p>
     <p><b id="n-hoje">0</b><span>hoje</span></p>
   </div>
@@ -67,7 +67,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:
     <g clip-path="url(#vis)">
       <rect width="300" height="300" fill="url(#ceu)"/>
       <path d="M0 196Q60 168 118 184T226 176T300 188V300H0Z" fill="#9fb98f"/><path d="M0 222Q80 202 160 214T300 208V300H0Z" fill="#7c9d62"/><path d="M0 250Q120 232 300 246V300H0Z" fill="#5f8249"/>
-      <g id="roda"><rect x="108" y="-1150" width="84" height="1330" fill="#fff"/><path d="M186 -1150h6V180h-6z" fill="#dcdcd4"/><path id="mp" fill="#17150d"/><path id="mv" fill="#cf2417"/><g id="mn" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="21" text-anchor="middle"></g></g>
+      <g id="roda"><rect x="108" y="-1530" width="84" height="1710" fill="#fff"/><path d="M186 -1530h6V180h-6z" fill="#dcdcd4"/><path id="mp" fill="#17150d"/><path id="mv" fill="#cf2417"/><g id="mn" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="21" text-anchor="middle"></g></g>
       <g stroke="#17150d" fill="none"><path d="M23 150H277M150 23V277" stroke-width="1.6"/><path d="M132 104H168M132 196H168" stroke-width="1.6"/></g>
     </g>
   </svg>
@@ -76,6 +76,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:
 </div></header>
 
 <style>
+.sub{color:var(--mut);font-size:16px;line-height:1.4}#niveis{display:grid;gap:0 56px}@media(min-width:860px){#niveis{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .sec{padding-block:30px 4px}.sec h2{margin-bottom:8px}
 .dois{display:grid;gap:0 56px}@media(min-width:860px){.dois{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .lin{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 14px;align-items:baseline;width:100%;min-height:60px;padding:12px 0;border-bottom:1px solid var(--lin)}
@@ -86,13 +87,14 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:
 #pe{padding-block:30px 40px;color:var(--mut);font-size:15px}#pe p+p{margin-top:8px}#pe button,#pe a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center;margin-right:22px}
 </style>
 <main class="faixa"><div class="miolo">
+  <section class="sec" aria-labelledby="t0"><h2 id="t0">Acima da prova</h2><p class="sub">Questões mais difíceis que as da prova, para você achar a prova fácil no dia. Comece pelo nível 1.</p><div id="niveis"></div></section>
   <section class="sec" aria-labelledby="t1"><h2 id="t1">Treinar</h2><div class="dois" id="acoes"></div></section>
   <div class="dois">
     <section class="sec" aria-labelledby="t2"><h2 id="t2">Por assunto</h2><div id="assuntos"></div></section>
     <section class="sec" aria-labelledby="t3"><h2 id="t3">Por prova</h2><div id="provas"></div></section>
   </div>
   <section class="sec" id="sims" aria-labelledby="t4" hidden><h2 id="t4">Últimos simulados</h2><div id="lsims"></div></section>
-  <footer id="pe"><p id="dica" hidden></p><p id="salvo">Progresso guardado neste aparelho.</p><p>Os enunciados foram reescritos a partir de provas reais, e as contas têm números novos. As 28 questões do treino são inéditas. Material de estudo, sem vínculo com as bancas.</p><p><button id="copia">Salvar cópia do progresso</button><button id="volta">Restaurar cópia</button><button id="zera">Zerar progresso</button><input type="file" id="arq" accept=".txt,.json,text/plain,application/json" hidden></p></footer>
+  <footer id="pe"><p id="dica" hidden></p><p id="salvo">Progresso guardado neste aparelho.</p><p>Os enunciados foram reescritos a partir de provas reais, e as contas têm números novos. As 28 do treino e as 75 acima da prova são inéditas. Material de estudo, sem vínculo com as bancas.</p><p><button id="copia">Salvar cópia do progresso</button><button id="volta">Restaurar cópia</button><button id="zera">Zerar progresso</button><input type="file" id="arq" accept=".txt,.json,text/plain,application/json" hidden></p></footer>
 </div></main>
 </div>
 
@@ -107,7 +109,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:
 #folha{flex:1;width:100%;max-width:720px;margin:0 auto;padding-block:20px 28px}
 .meta{color:var(--mut);font-size:15px;font-weight:500}
 #ctx{margin-top:12px;padding:10px 14px;background:var(--car);border-radius:8px;font-size:16px}
-#enun{font:500 21px/1.42 Barlow,system-ui,sans-serif;margin:10px 0 20px;outline:0}
+#enun,#frev summary,.enu{white-space:pre-line}#enun{font:500 21px/1.42 Barlow,system-ui,sans-serif;margin:10px 0 20px;outline:0}
 #ops{display:grid;gap:10px}#ops.ce{grid-template-columns:1fr 1fr}
 .op{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center;min-height:56px;padding:10px 14px;border-radius:10px;box-shadow:inset 0 0 0 1.5px var(--lin);font-size:18px;line-height:1.35;width:100%}
 .op b{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--car);font-size:17px}
@@ -184,7 +186,8 @@ fieldset{border:0;padding:0;margin:4px 0;display:grid;grid-template-columns:1fr 
 const $=(s,r=document)=>r.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const ASS={top:'Topografia e poligonais',alt:'Altimetria e relevo',car:'Escala, cartografia e UTM',geo:'Geodésia',gps:'GNSS',foto:'Fotogrametria e drones',sr:'Sensoriamento remoto',sig:'SIG e bancos de dados',erro:'Erros e ajustamento',obra:'Obras e estradas',cad:'Cadastro, parcelamento e leis',dwg:'AutoCAD'};
-const PRO=[[5,'SEPLAG/SEAPA-DF 2009','Engenheiro Agrimensor, certo ou errado'],[1,'Consulpam 2023','Engenheiro Agrimensor, Araraquara/SP'],[2,'Consulpam 2026','Topógrafo, Eusébio/CE'],[8,'Consulpam 2014','Topógrafo, Guarapuava/PR'],[3,'CAESB-DF 2025','Engenheiro Agrimensor, cinco alternativas'],[6,'IBRAM-DF 2009','Topógrafo, certo ou errado'],[7,'TERRACAP 2004','Topógrafo, certo ou errado'],[4,'Treino inédito','Cálculos e temas do Técnico']];
+const PRO=[[5,'SEPLAG/SEAPA-DF 2009','Engenheiro Agrimensor, certo ou errado'],[1,'Consulpam 2023','Engenheiro Agrimensor, Araraquara/SP'],[2,'Consulpam 2026','Topógrafo, Eusébio/CE'],[8,'Consulpam 2014','Topógrafo, Guarapuava/PR'],[3,'CAESB-DF 2025','Engenheiro Agrimensor, cinco alternativas'],[6,'IBRAM-DF 2009','Topógrafo, certo ou errado'],[7,'TERRACAP 2004','Topógrafo, certo ou errado'],[4,'Treino inédito','Cálculos e temas do Técnico'],[9,'Acima da prova','']];
+const NIV=[[1,'Um degrau acima da prova'],[2,'Duas ou três contas na mesma questão'],[3,'O mais difícil, com pegadinhas']],tniv=d=>`Nível ${d}, acima da prova`;
 const NP=Object.fromEntries(PRO.map(p=>[p[0],p[1]]));
 const TEC=new Set(['top','alt','car','gps','obra','cad','dwg']);
 const LET='abcde';
@@ -202,20 +205,20 @@ function mescla(R){R=obj(R);
   const une=(k,i,tam)=>{const r=obj(R[k]);for(const n in r){const v=Array.isArray(r[n])?r[n].slice(0,tam).map(num):null;if(!/^\d+$/.test(n)||!v||v.length<tam)continue;if(!S[k][n]||v[i]>S[k][n][i])S[k][n]=v}};
   une('q',3,4);une('m',1,2);
   const rd=obj(R.d);for(const d in rd)if(/^\d{4}-\d\d-\d\d$/.test(d)&&num(rd[d])>num(S.d[d]))S.d[d]=num(rd[d]);
-  const rs=obj(R.s);for(const t in rs)if(/^\d+$/.test(t)&&!S.s[t]){const o=obj(rs[t]);S.s[t]={n:num(o.n),a:num(o.a),g:num(o.g),c:o.c==='t'?'t':'e'}}}
+  const rs=obj(R.s);for(const t in rs)if(/^\d+$/.test(t)&&!S.s[t]){const o=obj(rs[t]);S.s[t]={n:num(o.n),a:num(o.a),g:num(o.g),c:o.c==='t'?'t':'e',...(o.d?{d:1}:{})}}}
 let pediu=false;
 function guarda(){const ok=gr('qagr:estado',S);$('#salvo').textContent=ok?'Progresso guardado neste aparelho.':'O aparelho não deixou guardar o progresso. Libere espaço ou saia do modo anônimo.';if(!pediu){pediu=true;navigator.storage?.persist?.().catch(()=>{})}}
 
 /* ---------- contas ---------- */
 const hojeK=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const feita=q=>S.q[q.n],erro=q=>S.q[q.n]&&!S.q[q.n][0],nova=q=>!S.q[q.n],marc=q=>S.m[q.n]&&S.m[q.n][0];
+const feita=q=>S.q[q.n],erro=q=>S.q[q.n]&&!S.q[q.n][0],nova=q=>!S.q[q.n],marc=q=>S.m[q.n]&&S.m[q.n][0],nvs=()=>{const l=Q.filter(nova),p=l.filter(q=>!q.d);return p.length?p:l};
 const mist=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const pct=(a,b)=>b?Math.round(100*a/b):0,pl=(n,s,p)=>n+' '+(n===1?s:p);
 const hms=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?h+':'+String(m).padStart(2,'0')+':'+x:m+':'+x};
 function registra(n,ok){const a=S.q[n]||[0,0,0,0],t=Date.now();S.q[n]=[ok?1:0,a[1]+1,a[2]+(ok?1:0),t];const h=hojeK();S.d[h]=num(S.d[h])+1}
 
 /* ---------- mira ---------- */
-(()=>{const U=4;let p='',v='',n='';for(let d=0;d<31;d++){let s='';const y=k=>150-(d*10+k)*U,R=(x,k,w,h)=>s+=`M${x} ${y(k+h)}h${w}v${h*U}h${-w}z`;
+(()=>{const U=4;let p='',v='',n='';for(let d=0;d<38;d++){let s='';const y=k=>150-(d*10+k)*U,R=(x,k,w,h)=>s+=`M${x} ${y(k+h)}h${w}v${h*U}h${-w}z`;
   for(const k of [0,2,4])R(108,k,36,1);R(108,0,12,5);for(const k of [5,7,9])R(150,k,36,1);R(174,5,12,5);
   const verm=Math.floor(d/10)%2===1;verm?v+=s:p+=s;if(d)n+=`<text x="165" y="${y(1.1)}" fill="${verm?'#cf2417':'#17150d'}">${d*10}</text>`}
   $('#mp').setAttribute('d',p);$('#mv').setAttribute('d',v);$('#mn').innerHTML=n})();
@@ -226,14 +229,15 @@ const linha=(d,t,l,sub)=>`<button class="lin" ${d}><strong>${esc(t)}</strong><em
 function casa(){const f=Q.filter(feita).length,e=Q.filter(erro).length;let tt=0,th=0;for(const n in S.q)if(BY[n]){tt+=S.q[n][1];th+=S.q[n][2]}
   $('#n-resp').textContent=f;$('#n-ace').textContent=tt?pct(th,tt)+'%':'–';$('#n-hoje').textContent=num(S.d[hojeK()]);
   $('#roda').style.transform=`translateY(${f*4}px)`;$('#luneta').setAttribute('aria-label',`Mira vista pela luneta: a leitura marca ${f} de ${Q.length} questões respondidas`);
-  if(!Q.length)return;const novas=Q.filter(nova).length,ma=Q.filter(marc).length,b=$('#ir');b.disabled=false;
+  if(!Q.length)return;const novas=nvs().length,ma=Q.filter(marc).length,b=$('#ir');b.disabled=false;
   b.textContent=sess?`Continuar ${sess.m==='sim'?'o simulado':'a rodada'}, ${sess.i+1} de ${sess.ids.length}`:novas?(f?`Responder ${Math.min(10,novas)} novas`:'Começar com 10 questões'):e?'Revisar as erradas':'Refazer 10 sorteadas';
   const A=(id,t,s,q,des)=>`<button class="lin" id="${id}" ${des?'disabled':''}><strong>${t}</strong><em>${q}</em><small>${s}</small></button>`;
-  $('#acoes').innerHTML=A('a-nov','10 novas','Sorteadas entre as que você ainda não respondeu',pl(novas,'nova','novas'),!novas)+A('a-err','Revisar erradas','A questão sai daqui quando você acertar',pl(e,'errada','erradas'),!e)+A('a-mar','Marcadas','As que você guardou com o marcador',pl(ma,'marcada','marcadas'),!ma)+A('a-sim','Simulado','Múltipla escolha, com relógio, resposta só no fim','20 ou 50');
+  $('#acoes').innerHTML=A('a-nov','10 novas','Do nível da prova, entre as que você ainda não respondeu',pl(novas,'nova','novas'),!novas)+A('a-err','Revisar erradas','A questão sai daqui quando você acertar',pl(e,'errada','erradas'),!e)+A('a-mar','Marcadas','As que você guardou com o marcador',pl(ma,'marcada','marcadas'),!ma)+A('a-sim','Simulado','Múltipla escolha, com relógio, resposta só no fim','20 ou 50');
   $('#assuntos').innerHTML=Object.keys(ASS).map(a=>linha(`data-a="${a}"`,ASS[a],Q.filter(q=>q.a===a))).join('');
-  $('#provas').innerHTML=PRO.map(p=>linha(`data-p="${p[0]}"`,p[1],Q.filter(q=>q.p===p[0]),p[2])).join('');
+  $('#niveis').innerHTML=NIV.map(v=>linha(`data-d="${v[0]}"`,'Nível '+v[0],Q.filter(q=>q.d===v[0]),v[1])).join('');
+  $('#provas').innerHTML=PRO.filter(p=>p[0]!==9).map(p=>linha(`data-p="${p[0]}"`,p[1],Q.filter(q=>q.p===p[0]),p[2])).join('');
   const ss=Object.keys(S.s).map(Number).sort((a,b)=>b-a).slice(0,5);$('#sims').hidden=!ss.length;
-  $('#lsims').innerHTML=ss.map(t=>{const s=S.s[t];return`<div class="lin" style="min-height:0"><strong>${s.a} de ${s.n} (${pct(s.a,s.n)}%)</strong><em>${new Date(t).toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}, ${hms(s.g)}</em><small>${s.c==='t'?'Técnico':'Engenheiro'}</small></div>`}).join('')}
+  $('#lsims').innerHTML=ss.map(t=>{const s=S.s[t];return`<div class="lin" style="min-height:0"><strong>${s.a} de ${s.n} (${pct(s.a,s.n)}%)</strong><em>${new Date(t).toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}, ${hms(s.g)}</em><small>${s.c==='t'?'Técnico':'Engenheiro'}${s.d?', mais difícil que a prova':''}</small></div>`}).join('')}
 
 /* ---------- janela de escolha ---------- */
 const dl=$('#dl');
@@ -241,8 +245,8 @@ function janela(t,p,h){$('#dlt').textContent=t;$('#dlp').textContent=p;$('#dlp')
 function escolhe(l,t){const n=l.filter(nova),e=l.filter(erro);
   janela(t,`${pl(l.length,'questão','questões')}, em ordem sorteada.`,`<button type="button" class="btn" data-f="n" ${n.length?'':'disabled'}>Só as novas (${n.length})</button><button type="button" class="btn vaz" data-f="e" ${e.length?'':'disabled'}>Só as erradas (${e.length})</button><button type="button" class="btn vaz" data-f="t">Todas (${l.length})</button>`);
   $('#dlc').onclick=v=>{const f=v.target.closest('[data-f]')?.dataset.f;if(!f)return;dl.close();comeca(mist(f==='n'?n:f==='e'?e:l),t)}}
-function simulado(){janela('Simulado','Só múltipla escolha, como na prova da SEEC-DF. A resposta aparece no fim.',`<fieldset><legend>Cargo</legend><label class="esc"><input type="radio" name="cg" id="cg-e" value="e" checked>Engenheiro</label><label class="esc"><input type="radio" name="cg" id="cg-t" value="t">Técnico</label></fieldset><fieldset><legend>Quantidade</legend><label class="esc"><input type="radio" name="qt" id="qt-20" value="20" checked>20 questões</label><label class="esc"><input type="radio" name="qt" id="qt-50" value="50">50 questões</label></fieldset><button type="button" class="btn" id="sim-ir">Começar simulado</button>`);
-  $('#dlc').onclick=v=>{if(v.target.id!=='sim-ir')return;const c=$('input[name=cg]:checked').value,k=+$('input[name=qt]:checked').value;dl.close();const l=Q.filter(q=>q.o&&(c==='e'||TEC.has(q.a)));comeca(mist(l).slice(0,k),'Simulado','sim',c)}}
+function simulado(){janela('Simulado','Só múltipla escolha, como na prova da SEEC-DF. A resposta aparece no fim.',`<fieldset><legend>Cargo</legend><label class="esc"><input type="radio" name="cg" id="cg-e" value="e" checked>Engenheiro</label><label class="esc"><input type="radio" name="cg" id="cg-t" value="t">Técnico</label></fieldset><fieldset><legend>Quantidade</legend><label class="esc"><input type="radio" name="qt" id="qt-20" value="20" checked>20 questões</label><label class="esc"><input type="radio" name="qt" id="qt-50" value="50">50 questões</label></fieldset><fieldset><legend>Dificuldade</legend><label class="esc"><input type="radio" name="df" id="df-p" value="p" checked>Como na prova</label><label class="esc"><input type="radio" name="df" id="df-d" value="d">Mais difícil</label></fieldset><button type="button" class="btn" id="sim-ir">Começar simulado</button>`);
+  $('#dlc').onclick=v=>{if(v.target.id!=='sim-ir')return;const c=$('input[name=cg]:checked').value,k=+$('input[name=qt]:checked').value,df=$('#df-d').checked;dl.close();const l=Q.filter(q=>q.o&&!!q.d===df&&(c==='e'||TEC.has(q.a)));comeca(mist(l).slice(0,k),'Simulado','sim',c)}}
 
 /* ---------- desenhos das explicações: cada um devolve [altura, desenho, descrição] ---------- */
 const FIG=(()=>{
@@ -316,6 +320,14 @@ return{
  calante:()=>[180,R(124,10,72,48,'fc')+P('k','M124 10h72v48h-72z')+C(160,34,13,'k')+C(160,34,6,'fk')+R(124,62,72,15,'fy',7)+C(160,69.5,5,'fw')+P('mk','M151 62v15M169 62v15')+T(206,75,'bolha no centro','p','start')+R(84,82,152,11,'fc')+P('k','M84 82h152v11h-152z')+[104,160,216].map(x=>P('k',`M${x} 93V134`)+R(x-13,104,26,18,'fv',3)).join('')+R(76,134,168,11,'fc')+P('k','M76 134h168v11h-168z')+seta(58,112,58,88,'v')+seta(58,116,58,140,'v')+T(46,104,'sobe','p','end')+T(46,134,'desce','p','end')+T(160,168,'três calantes, na base','tv'),'Três parafusos calantes na base: girando, eles sobem ou descem o aparelho até a bolha ficar no centro'],
  amarr:()=>[184,P('fa','M186 52L290 40L304 126L220 148Z')+P('v','M186 52L290 40L304 126L220 148Z')+T(250,98,'área medida','p')+P('eg','M46 48L186 52M62 142L220 148')+P('fy','M46 34l12 21h-24zM62 128l12 21h-24z')+C(46,48,2.5,'fk')+C(62,142,2.5,'fk')+T(46,26,'vértice 1')+T(62,170,'vértice 2')+T(120,42,'até 500 m','te')+T(142,138,'até 500 m','te'),'A área medida ligada a dois vértices da rede, cada um a até 500 m'],
  reverb:()=>[178,R(8,108,304,40,'fb')+P('me','M84 126q7-7 14 0t14 0t14 0t14 0M128 138q7-7 14 0t14 0t14 0t14 0')+P('k','M8 148H312M46 66L28 148M46 66L64 148M46 66V148')+R(32,50,28,16,'fy',3)+R(234,20,14,128,'fw')+[0,1,2,3,4,5,6,7].map(k=>R(k%2?234:241,20+k*16,7,8,'fp')).join('')+P('k','M234 20h14v128h-14z')+P('v','M62 56L234 50')+P('eg','M62 62L234 126')+T(146,42,'visada boa','tv')+T(177,79,'a imagem treme','te')+cota(262,108,262,148,'me')+T(271,133,'50 cm','te','start')+T(160,168,'ar quente junto ao chão','p'),'Nos primeiros 50 cm do chão, o ar quente faz a imagem da mira tremer'],
+ muro:()=>[182,P('fa','M96 138L183 34L180 153Z')+P('g','M96 138V70')+T(96,62,'N','p')+arco(96,138,40,0,40,'m')+arco(96,138,56,40,100,'e')+P('v','M96 138L183 34M96 138L180 153')+P('e','M183 34L180 153')+C(96,138,4.5,'fk')+C(183,34,4.5,'fk')+C(180,153,4.5,'fk')+T(166,112,'60°','te')+T(132,82,'80 m','tv','end')+T(132,166,'50 m','tv')+T(196,38,'P1','','start')+T(192,160,'P2','','start')+T(196,98,'muro = ?','te','start')+T(84,143,'estação','p','end'),'Da estação saem duas visadas, de 80 e 50 metros, com 60 graus entre elas; o muro liga as duas pontas'],
+ inter:()=>[176,P('fa','M52 142L252 142L202 55.4Z')+P('g','M52 142V86M252 142V86')+T(52,78,'N','p')+T(252,78,'N','p')+P('k','M52 142H252')+P('v','M52 142L202 55.4')+P('m','M252 142L202 55.4')+arco(52,142,52,60,90,'e')+arco(252,142,30,270,330,'e')+P('m','M193.3 60.4l5 8.7l8.7-5')+C(52,142,4.5,'fk')+C(252,142,4.5,'fk')+C(202,55.4,5,'fe')+T(122,134,'30°','te')+T(212,130,'60°','te')+T(202,42,'P','te')+T(112,92,'?','tv')+T(38,147,'A','','end')+T(266,147,'B','','start')+T(152,162,'200 m'),'Triângulo A, B e P, com 30 graus em A, 60 graus em B e 90 graus em P'],
+ batim:()=>[182,P('fl','M8 44H312V150Q240 166 160 152T8 146Z')+P('h','M8 44H312')+P('k','M8 146Q80 138 160 152T312 150')+P('fy','M118 30h84l-12 20h-60z')+R(155,50,10,12,'fk',2)+seta(153,66,153,148,'e')+seta(167,150,167,70,'v')+cota(108,44,108,62)+T(100,58,'0,40 m','','end')+cota(108,62,108,148)+T(100,110,'12,00 m','','end')+T(182,100,'vai e volta','p','start')+T(182,118,'em 0,016 s','p','start')+T(306,36,'cota 632,00 m','','end')+T(160,174,'fundo: cota = ?','te'),'O barco manda o som ao fundo e recebe o eco; o sensor fica 0,40 metro dentro da água'],
+ divtri:()=>[180,P('fc','M160 16L50 148H270Z')+P('fa','M160 16L77.5 115H242.5Z')+P('k','M160 16L50 148H270Z')+P('e','M77.5 115H242.5')+T(160,90,'1.800 m²','tv')+T(160,137,'1.400 m²','p')+T(250,110,'cerca','te','start')+cota(50,158,270,158)+T(160,176,'base de 100 m'),'Triângulo cortado por uma cerca paralela à base; em cima ficam 1.800 metros quadrados'],
+ antena:()=>[188,P('k','M12 166H308')+P('fy','M118 46Q160 14 202 46Z')+R(112,46,96,9,'fk',2)+P('k','M160 55V166')+P('fk','M152 166h16l-4-10h-8z')+P('v','M150 55V166')+P('e','M168 164L206 57')+C(160,32,4,'fe')+T(168,24,'centro de fase','te','start')+T(142,116,'1,120 m','tv','end')+T(196,118,'1,130 m','te','start')+cota(222,32,222,55)+T(232,48,'0,080 m','','start')+cota(160,66,208,66,'m')+T(222,82,'0,150 m','p','start')+T(160,182,'marco'),'Antena sobre o marco: a fita vai inclinada até a borda, e a altura certa é a vertical até o centro de fase'],
+ serra:()=>[192,P('g','M20 40H306')+P('fa','M8 160H170L214 124L258 160H312V174H8Z')+P('k','M8 160H170L214 124L258 160H312')+cam(110,38)+cota(110,46,110,158)+T(102,106,'1.500 m','','end')+cota(214,42,214,122,'me')+T(222,86,'1.200 m','te','start')+T(306,30,'avião a 2.000 m','p','end')+T(60,152,'500 m','p')+T(262,140,'800 m','p','start')+T(160,188,'altitudes contadas do nível do mar','p'),'O avião está 1.500 metros acima do terreno baixo, mas só 1.200 metros acima do topo da serra'],
+ malha:()=>{const X=[90,160,230],Y=[28,98,168],w=[[1,2,1],[2,4,2],[1,2,1]];return[206,R(90,28,140,140,'fa')+P('v','M90 28h140v140h-140zM160 28v140M90 98h140')+Y.map((y,i)=>X.map((x,j)=>C(x,y,13,w[i][j]===4?'fy':'fc')+C(x,y,13,'k')+T(x,y+5,w[i][j],w[i][j]===4?'ty':'')).join('')).join('')+T(252,66,'canto: 1','p','start')+T(252,102,'lado: 2','p','start')+T(252,138,'centro: 4','p','start')+T(160,200,'peso de cada ponto'),'Malha de quatro quadrados: o canto tem peso 1, o meio do lado tem peso 2 e o centro tem peso 4']},
+ cad:()=>{const B=xy(150,100,84,120);return[208,P('g','M150 20V180M66 100H246')+T(150,14,'N')+T(258,105,'L','','start')+arco(150,100,54,0,120,'v')+arco(150,100,34,120,90,'e')+ponta(...xy(150,100,34,120),30,'e')+ponta(...xy(150,100,54,120),210,'v')+P('k',`M150 100L${B}`)+C(150,100,4.5,'fk')+T(204,64,'120°','tv','start')+T(114,142,'330°','te','end')+T(232,150,'50 m','','start')+T(150,202,'verde: azimute. vermelho: AutoCAD','p'),'A mesma linha: azimute de 120 graus a partir do norte e 330 graus a partir do leste no AutoCAD']},
  lay:()=>{const D=(x,y)=>Math.hypot(x-26,y-24),t=[172,62],b=[142,150],a=(q,r)=>{const g=Math.atan2(q[0]-26,24-q[1])*180/Math.PI;return arco(26,24,n(r),g-8,g+8,'m')};return[214,P('fa','M142 150L172 62L268 150Z')+P('k','M112 150H308M142 150L172 62L268 150')+a(t,D(...t))+a(b,D(...b))+P('e',`M26 24L${t}`)+P('v',`M26 24L${b}`)+R(12,14,20,14,'fk',2)+C(...t,4.5,'fe')+C(...b,4.5,'fv')+T(38,16,'radar','p','start')+T(182,58,'topo','te','start')+T(150,168,'base','tv')+leg(190,'e','até o topo: menor, chega antes')+leg(209,'v','até a base: maior, chega depois'),'O topo do morro está mais perto do radar do que a base']}
 }})();
 const figura=s=>{const[k,...a]=s.split('|'),f=FIG[k]&&FIG[k](...a);return f?`<figure class="fig"><svg viewBox="0 0 320 ${f[0]}" role="img" aria-label="${esc(f[2])}">${f[1]}</svg></figure>`:''};
@@ -353,7 +365,7 @@ function desenha(foco=true){const n=sess.ids[sess.i],q=BY[n],r=sess.r[n],feito=r
   $('#pos').textContent=`${sess.i+1} de ${sess.ids.length}`;$('#rel').hidden=sess.m!=='sim';$('#rel').textContent=hms(sess.g);
   $('#marca').setAttribute('aria-pressed',!!marc(q));
   $('#trilho').innerHTML=sess.ids.length>60?`<i class="f" style="flex:${sess.i+1}"></i><i style="flex:${sess.ids.length-sess.i-1}"></i>`:sess.ids.map((k,j)=>`<i class="${j===sess.i?'h':sess.r[k]==null?'':sess.m==='sim'?'f':sess.r[k]===BY[k].r?'c':'e'}"></i>`).join('');
-  $('#meta').textContent=NP[q.p]+' · '+ASS[q.a];$('#ctx').hidden=!q.c;$('#ctx').textContent=q.c||'';$('#enun').textContent=q.q;
+  $('#meta').textContent=(q.d?'Acima da prova, nível '+q.d:NP[q.p])+' · '+ASS[q.a];$('#ctx').hidden=!q.c;$('#ctx').textContent=q.c||'';$('#enun').textContent=q.q;
   const o=q.o||['Certo','Errado'];$('#ops').className=q.o?'':'ce';
   $('#ops').innerHTML=o.map((x,j)=>{let k='',s='';if(ver){if(j===q.r){k='certa';s=j===r?'Sua resposta, certa':'Resposta certa'}else if(j===r){k='errada';s='Sua resposta'}}else if(j===r)k='s';return`<button class="op ${k}" data-j="${j}" ${ver?'aria-disabled="true"':''} ${sess.m==='sim'?`aria-pressed="${j===r}"`:''}><b>${LET[j]}</b><span>${esc(x)}</span>${s?`<small>${s}</small>`:''}</button>`}).join('');
   $('#resp').innerHTML=ver?`<h3 class="${r===q.r?'a':'x'}">${r===q.r?'Acertou':'Errou'}</h3><p>${esc(q.e)}</p>${q.x?`<details class="exp" ${r===q.r?'':'open'}><summary>${passos(q)>1?'Explicação passo a passo':'Explicação completa'}</summary><div class="xp">${explica(q,r)}</div></details>`:''}<p class="meta">Questão ${q.n}${q.n<286?' do caderno':''}${q.f?', '+esc(q.f.replace('q.','questão'))+' da prova original':', inédita'}</p>`:'';
@@ -364,24 +376,24 @@ function responde(j){const n=sess.ids[sess.i],q=BY[n];if(sess.m==='sim'){sess.r[
 function avanca(){if(sess.i<sess.ids.length-1){sess.i++;gr('qagr:rodada',sess);desenha();return}
   if(sess.m==='sim'){const fal=sess.ids.filter(n=>sess.r[n]==null).length;if(fal){janela('Terminar o simulado?',`${pl(fal,'questão ficou','questões ficaram')} sem resposta e ${fal===1?'conta':'contam'} como erro.`,'<button type="button" class="btn" id="tm">Terminar agora</button>');$('#dlc').onclick=v=>{if(v.target.id==='tm'){dl.close();termina()}};return}}
   termina()}
-function termina(){const s=sess;if(s.m==='sim'){for(const n of s.ids)if(s.r[n]!=null)registra(n,s.r[n]===BY[n].r);const a=s.ids.filter(n=>s.r[n]===BY[n].r).length,t=Date.now();S.s[t]={n:s.ids.length,a,g:s.g,c:s.c};guarda()}
+function termina(){const s=sess;if(s.m==='sim'){for(const n of s.ids)if(s.r[n]!=null)registra(n,s.r[n]===BY[n].r);const a=s.ids.filter(n=>s.r[n]===BY[n].r).length,t=Date.now();S.s[t]={n:s.ids.length,a,g:s.g,c:s.c,...(s.ids.every(n=>BY[n].d)?{d:1}:{})};guarda()}
   ult=s;sess=null;gr('qagr:rodada',null);resultado();mostra('fim');$('#nota').focus({preventScroll:true})}
 
 /* ---------- resultado ---------- */
-function resultado(){const s=ult,sim=s.m==='sim',l=(sim?s.ids:s.ids.filter(n=>s.r[n]!=null)).map(n=>BY[n]),ac=l.filter(q=>s.r[q.n]===q.r),er=l.filter(q=>s.r[q.n]!==q.r),pu=s.ids.length-l.length;
+function resultado(){const s=ult,sim=s.m==='sim',l=(sim?s.ids:s.ids.filter(n=>s.r[n]!=null)).map(n=>BY[n]),ac=l.filter(q=>s.r[q.n]===q.r),er=l.filter(q=>s.r[q.n]!==q.r),pu=s.ids.length-l.length,nv=!sim&&l.length&&l[0].d&&l.every(q=>q.d===l[0].d)?l[0].d:0,do_=d=>Q.filter(q=>q.d===d&&nova(q)),sobe=nv&&nv<3&&!do_(nv).length&&do_(nv+1).length?1:0,mais=nv?do_(nv+sobe):nvs();
   $('#nota').textContent=`${ac.length} de ${l.length}`;
-  $('#fimt').textContent=!l.length?'Nenhuma questão respondida nesta rodada.':`${pct(ac.length,l.length)}% de acerto em ${ROT[s.t]||s.t}${sim?`, no tempo de ${hms(s.g)}`:''}${pu?`. ${pl(pu,'pulada','puladas')}`:''}.`;
-  $('#fbts').innerHTML=(er.length?`<button class="btn" id="r-err">Refazer as erradas (${er.length})</button>`:'')+`<button class="btn ${er.length?'vaz':''}" id="r-nov">Mais 10 novas</button><button class="btn vaz" id="r-ini">Início</button>`;
-  $('#r-nov').disabled=!Q.some(nova);$('#r-ini').onclick=()=>mostra('inicio');$('#r-nov').onclick=novas;if(er.length)$('#r-err').onclick=()=>comeca(mist(er),'erradas da rodada');
+  $('#fimt').textContent=!l.length?'Nenhuma questão respondida nesta rodada.':`${pct(ac.length,l.length)}% de acerto em ${ROT[s.t]||s.t}${sim?`, no tempo de ${hms(s.g)}`:''}${pu?`. ${pl(pu,'pulada','puladas')}`:''}.${nv?pct(ac.length,l.length)<70?' Abaixo de 70%, vale ler as explicações e refazer as erradas antes de seguir.':nv<3?` Com 70% ou mais, já dá para subir ao nível ${nv+1}.`:' Com 70% ou mais aqui, as questões da prova devem parecer mais fáceis.':''}`;
+  $('#fbts').innerHTML=(er.length?`<button class="btn" id="r-err">Refazer as erradas (${er.length})</button>`:'')+`<button class="btn ${er.length?'vaz':''}" id="r-nov">${sobe?`Ir para o nível ${nv+1}`:nv?mais.length?`Mais ${Math.min(10,mais.length)} do nível ${nv}`:`Nível ${nv} completo`:'Mais 10 novas'}</button><button class="btn vaz" id="r-ini">Início</button>`;
+  $('#r-nov').disabled=!mais.length;$('#r-ini').onclick=()=>mostra('inicio');$('#r-nov').onclick=()=>nv?comeca(mist(mais).slice(0,10),tniv(nv+sobe)):novas();if(er.length)$('#r-err').onclick=()=>comeca(mist(er),'erradas da rodada');
   $('#fass').innerHTML=Object.keys(ASS).map(a=>{const x=l.filter(q=>q.a===a);if(!x.length)return'';const c=x.filter(q=>s.r[q.n]===q.r).length;return`<div class="lin" style="min-height:0"><strong>${ASS[a]}</strong><em>${c} de ${x.length}</em><span class="bar"><i class="c" style="width:${100*c/x.length}%"></i><i class="e" style="width:${100-100*c/x.length}%"></i></span></div>`}).join('');
   $('#rever').hidden=!er.length;$('#frev').innerHTML=er.map(q=>{const o=q.o||['Certo','Errado'],r=s.r[q.n];return`<details data-n="${q.n}"><summary>${esc(q.q)}</summary>${q.c?`<p>${esc(q.c)}</p>`:''}<p class="r1">Sua resposta: ${r==null?'em branco':esc(o[r])}</p><p class="r2">Resposta certa: ${esc(o[q.r])}</p><p>${esc(q.e)}</p><div class="xp"></div></details>`}).join('')}
 /* a explicação de cada questão só é montada quando a pessoa abre */
 $('#frev').addEventListener('toggle',e=>{const d=e.target,x=d.open&&$('.xp:empty',d),q=x&&BY[d.dataset.n];if(q&&q.x)x.innerHTML=explica(q,ult.r[q.n])},true);
 
 /* ---------- toques ---------- */
-const novas=()=>comeca(mist(Q.filter(nova)).slice(0,10),'novas'),errs=()=>comeca(mist(Q.filter(erro)),'erradas');
+const novas=()=>comeca(mist(nvs()).slice(0,10),'novas'),errs=()=>comeca(mist(Q.filter(erro)),'erradas');
 $('#ir').onclick=()=>{if(sess){mostra('quiz');desenha()}else if(Q.some(nova))novas();else if(Q.some(erro))errs();else comeca(mist(Q).slice(0,10),'sorteadas')};
-$('#inicio').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;if(b.dataset.a)escolhe(Q.filter(q=>q.a===b.dataset.a),ASS[b.dataset.a]);else if(b.dataset.p)escolhe(Q.filter(q=>q.p===+b.dataset.p),NP[b.dataset.p]);else if(b.id==='a-nov')novas();else if(b.id==='a-err')errs();else if(b.id==='a-mar')comeca(mist(Q.filter(marc)),'marcadas');else if(b.id==='a-sim')simulado()});
+$('#inicio').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;if(b.dataset.d)escolhe(Q.filter(q=>q.d===+b.dataset.d),tniv(b.dataset.d));else if(b.dataset.a)escolhe(Q.filter(q=>q.a===b.dataset.a),ASS[b.dataset.a]);else if(b.dataset.p)escolhe(Q.filter(q=>q.p===+b.dataset.p),NP[b.dataset.p]);else if(b.id==='a-nov')novas();else if(b.id==='a-err')errs();else if(b.id==='a-mar')comeca(mist(Q.filter(marc)),'marcadas');else if(b.id==='a-sim')simulado()});
 $('#zera').onclick=()=>{janela('Zerar o progresso?','Apaga as respostas, as marcadas e os simulados deste aparelho. Não dá para desfazer.','<button type="button" class="btn" id="zs">Zerar tudo</button>');$('#dlc').onclick=v=>{if(v.target.id!=='zs')return;dl.close();S={v:1,q:{},m:{},d:{},s:{}};sess=null;gr('qagr:rodada',null);guarda();casa()}};
 $('#ops').addEventListener('click',e=>{const b=e.target.closest('.op');if(b&&b.getAttribute('aria-disabled')!=='true')responde(+b.dataset.j)});
 $('#prox').onclick=avanca;$('#ant').onclick=()=>{if(sess.i){sess.i--;gr('qagr:rodada',sess);desenha()}};$('#sai').onclick=()=>mostra('inicio');

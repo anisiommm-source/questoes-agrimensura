@@ -1,5 +1,5 @@
 // Guarda o app no aparelho para abrir sem internet. A cada mudança nos arquivos, aumente a VERSAO.
-const VERSAO = 'questoes-v4';
+const VERSAO = 'questoes-v5';
 const ARQUIVOS = ['./', 'questoes.json', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-mask-192.png', 'icon-mask-512.png', 'apple-180.png',
   'fontes/barlow-400.woff2', 'fontes/barlow-500.woff2', 'fontes/barlow-600.woff2', 'fontes/barlow-700.woff2', 'fontes/barlow-condensed-600.woff2', 'fontes/barlow-condensed-700.woff2'];
 const novo = f => new Request(f, { cache: 'reload' });
