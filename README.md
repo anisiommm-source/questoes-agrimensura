@@ -1,6 +1,6 @@
 # Questões de agrimensura
 
-App com 285 questões de concurso de agrimensura e topografia, com explicação passo a passo, desenhos, revisão das erradas e simulado. Funciona sem internet depois de instalado.
+App com 305 questões de concurso de agrimensura e topografia, com explicação passo a passo, desenhos, revisão das erradas e simulado. Funciona sem internet depois de instalado.
 
 **Abrir:** https://anisiommm-source.github.io/questoes-agrimensura/
 
